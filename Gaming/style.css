@@ -1,0 +1,209 @@
+body {
+    font-family: Tahoma, sans-serif;
+    margin: 0;
+    background-color: #121212;
+    color: #f0f0f0;
+    line-height: 1.6;
+}
+.main-header {
+    background-color: #1a1a1a;
+    padding: 2rem;
+    text-align: center;
+    border-bottom: 3px solid #7700ff;
+}
+.main-header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    color: #00ffcc;
+    text-shadow: 0 0 10px rgba(0, 255, 204, 0.5);
+}
+.main-menu {
+    background-color: #252525;
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+.main-menu ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.main-menu li {
+    margin: 0 1.5rem;
+    position: relative;
+}
+.main-menu a {
+    color: #e0e0e0;
+    text-decoration: none;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+    padding: 0.5rem 1rem;
+}
+.main-menu a:hover {
+    color: #7700ff;
+    text-shadow: 0 0 8px rgba(119, 0, 255, 0.7);
+}
+.banner {
+    background: linear-gradient(135deg, #1a1a1a 0%, #330066 100%);
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 3rem;
+}
+.banner-content {
+    text-align: center;
+    z-index: 2;
+    animation: fadeIn 1.5s ease-out;
+}
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+.cta-button {
+    background-color: #7700ff;
+    border: none;
+    padding: 12px 30px;
+    color: white;
+    font-weight: bold;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 15px rgba(119, 0, 255, 0.5);
+}
+.cta-button:hover {
+    background-color: #9900ff;
+    transform: scale(1.05);
+    box-shadow: 0 0 25px rgba(153, 0, 255, 0.7);
+}
+.featured.products {
+    padding: 3rem 0;
+    background-color: #181818;
+    border-top: 1px solid #333;
+}
+.section-title {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    color: #00ffcc;
+    text-shadow: 0 0 8px rgba(0, 255, 204, 0.3);
+}
+.product-grid {
+    display: flex;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 2rem;
+    padding: 0 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.product-card {
+    background-color: #252525;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+.product-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+.product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-bottom: 2px solid #7700ff;
+}
+.product-card h3 {
+    padding: 1rem;
+    margin: 0;
+    color: #f0f0f0;
+}
+.price {
+    padding: 0 1rem;
+    font-weight: bold;
+    color: #00ffcc;
+    font-size: 1.2rem;
+}
+.add-to-cart {
+    background-color: #7700ff;
+    color: white;
+    border: none;
+    padding: 0.8rem;
+    width: 100%;
+    cursor: pointer;
+    transition: all 0.3 ease;
+}
+.add-to-cart:hover {
+    background-color: #9900ff;
+}
+.newsletter {
+    background-color: #1a1a1a;
+    padding: 3rem 0;
+    text-align: center;
+}
+.newsletter h2 {
+    color: #00ffcc;
+    margin-bottom: 1.5rem;
+    text-shadow: 0 0 8px rgba(0, 255, 204, 0.3);
+}
+.newsletter-form {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+.newsletter-form input {
+    flex-wrap: 1;
+    padding: 0.8rem;
+    border-radius: 30px;
+    border: none;
+    background-color: #252525;
+    color: white;
+}
+.newsletter-form button {
+    background-color: #7700ff;
+    color: white;
+    border: none;
+    padding: 0.8rem 2rem;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.newsletter-form button:hover {
+    background-color: #9900ff;
+    transform: scale(1.05);
+}
+.main-footer {
+    background-color: #0d0d0d;
+    color: #aaa;
+    padding: 3rem 0;
+}
+.footer-content {
+    display: flex;
+    justify-content: space-around;
+    max-width: 1200px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+}
+.footer-section {
+    flex: 1;
+    max-width: 250px;
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+}
+.footer-section h3{
+    color: #00ffcc;
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+}
+.copyright {
+    text-align: center;
+    padding-top: 2rem;
+ border-top: 1px solid #333;
+ width: 100%;   
+}
